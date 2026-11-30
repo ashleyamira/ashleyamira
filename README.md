@@ -1,4 +1,4 @@
-# Ashley Amira DJ. Marcelo.
+# Ashley Amira DJ. Marcelo
 
 **Fourth-Year BS Information Technology Student | Software Development & Quality Assurance**
 
